@@ -64,6 +64,6 @@ I like making things, figuring out how they work, and following questions that l
 ---
 
 <div align="center">
-  <h3>thanks for stopping by! 🌈</h3>
+  <h3>thanks for stopping by! </h3>
   <p>Here to learn, make things, get curious, repeat.</p>
 </div>
