@@ -3,8 +3,8 @@
   <img src="./header.svg" width="100%" alt="Asia Batool Memon — Design, code and experiment">
 
   <h1>Asia Batool Memon</h1>
-  <p><strong>Creative Designer · Front-End Learner</strong></p>
-  <p>Making things look good, learning how they work, and building along the way.</p>
+  <p><strong>Creative Designer · Curious Builder · Lifelong Learner</strong></p>
+  <p>Interested in how things look, how they work, and why people think the way they do.</p>
 
   <a href="https://www.linkedin.com/in/asia-batool-memon">LinkedIn</a>
   &nbsp; · &nbsp;
@@ -15,16 +15,25 @@
 
 ## 01 — A little about me
 
-I'm a creative designer getting deeper into the world of code.
+I'm a creative designer with a growing interest in technology, science, and how people think.
 
-I enjoy the visual side of building things, but I'm just as interested in understanding what happens behind the screen. Right now, I'm practising front-end development, strengthening my programming basics, and learning by making small projects.
+I enjoy the visual side of building things, but I'm also curious about what happens behind the scenes: how machines work, how technology is built, and how the human mind makes sense of the world. I'm learning through small projects, experimentation, and lots of questions.
 
 - 🎨 Background in graphic and visual design
 - 💻 Learning to build for the web
 - 🧩 Prefer experimenting and figuring things out hands-on
 - 🌱 Exploring open source and creative technology
 
-## 02 — My toolkit
+## 02 — Things I'm curious about
+
+- 🤖 **Robotics** — how software, electronics, and mechanics come together
+- ⚡ **Electronics** — understanding circuits and the technology around us
+- 🧠 **Psychology** — human behaviour, thinking, and the brain
+- ✈️ **Aviation** — aircraft, flight, and the systems behind aviation
+
+These are areas I'm interested in exploring and learning about, not skills I'm claiming to have mastered.
+
+## 03 — My toolkit
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-181316?style=for-the-badge&logo=html5&logoColor=E76F61" alt="HTML5">
@@ -39,7 +48,7 @@ I enjoy the visual side of building things, but I'm just as interested in unders
 
 **Currently learning:** JavaScript and C++ fundamentals.
 
-## 03 — Selected project
+## 04 — Selected project
 
 <div align="center">
   <a href="https://github.com/asiabatoolmemon/AcousticX">
@@ -52,7 +61,7 @@ I enjoy the visual side of building things, but I'm just as interested in unders
   <a href="https://github.com/asiabatoolmemon/AcousticX">SOURCE CODE ↗</a>
 </div>
 
-## 04 — What I'm exploring
+## 05 — What I'm exploring
 
 - Building interactive web projects with JavaScript
 - Getting stronger at programming fundamentals with C++
@@ -60,7 +69,7 @@ I enjoy the visual side of building things, but I'm just as interested in unders
 - Learning how open-source projects work
 - Exploring the intersection of design and technology
 
-## 05 — Find me
+## 06 — Find me
 
 <div align="center">
   <a href="https://www.linkedin.com/in/asia-batool-memon">
