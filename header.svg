@@ -1,40 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420">
 <defs>
-  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#FFF7E8"/>
-    <stop offset="1" stop-color="#F7F0FF"/>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF9EE"/>
+    <stop offset="1" stop-color="#F4F1FF"/>
   </linearGradient>
-  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-    <circle cx="3" cy="3" r="1.4" fill="#5D5268" opacity=".15"/>
+  <pattern id="grain" width="34" height="34" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="5" r="0.8" fill="#6C5B75" opacity=".12"/>
   </pattern>
 </defs>
-<rect width="1280" height="420" rx="26" fill="url(#paper)"/>
-<rect width="1280" height="420" rx="26" fill="url(#dots)"/>
-<!-- colourful playful shapes -->
-<circle cx="1090" cy="80" r="110" fill="#FFD166" opacity=".9"/>
-<circle cx="1190" cy="290" r="145" fill="#B8E0D2" opacity=".95"/>
-<path d="M850 390 C760 280 820 180 930 185 C1035 190 1035 310 960 350 C910 376 880 385 850 390Z" fill="#FF9B85"/>
-<path d="M111 40 C170 8 228 28 242 77 C254 119 218 145 175 138 C126 130 88 80 111 40Z" fill="#CDB4DB"/>
-<path d="M1020 130 l18 35 39 6 -29 27 7 39 -35 -19 -35 19 7 -39 -29 -27 39 -6Z" fill="#FF8FAB"/>
-<path d="M770 65 l12 24 27 4 -20 19 5 27 -24 -13 -24 13 5 -27 -20 -19 27 -4Z" fill="#8ECAE6"/>
-<!-- doodle loops -->
-<path d="M70 300 C20 250 90 205 130 250 S200 310 245 255" fill="none" stroke="#F28482" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 13"/>
-<path d="M1080 345 C1035 315 1045 275 1080 280 C1115 285 1115 325 1080 345" fill="none" stroke="#6D597A" stroke-width="4" stroke-linecap="round"/>
-<g fill="none" stroke="#4B4453" stroke-width="3" stroke-linecap="round">
-  <path d="M300 65 l10 18 20 3 -15 14 4 20 -19 -10 -18 10 4 -20 -15 -14 20 -3Z"/>
-  <path d="M690 315 q25 -35 50 0 q25 35 50 0"/>
+<rect width="1280" height="420" rx="28" fill="url(#bg)"/>
+<rect width="1280" height="420" rx="28" fill="url(#grain)"/>
+<!-- quiet colour blocks -->
+<path d="M875 0H1280V420H1035C1090 330 1060 270 1125 205C1190 135 1080 80 875 0Z" fill="#D9EFE5"/>
+<circle cx="1125" cy="115" r="104" fill="#FFE09A"/>
+<path d="M930 420C875 340 880 255 950 222C1025 186 1080 255 1052 333C1037 377 1000 402 985 420Z" fill="#F7B7A8"/>
+<path d="M104 68C139 24 205 31 222 78C239 125 194 161 148 146C105 132 79 100 104 68Z" fill="#DCCBF1"/>
+<!-- simple doodles -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M770 94l12 22 25 4-18 17 4 25-23-12-22 12 4-25-18-17 25-4Z" stroke="#8C75A8" stroke-width="3"/>
+  <path d="M1120 286c20-24 45-24 61 0m-61 0c20 24 45 24 61 0" stroke="#4E8B78" stroke-width="4"/>
+  <path d="M82 302c30-30 58 30 88 0s58 30 88 0" stroke="#E58B78" stroke-width="4"/>
+  <path d="M1175 55l0 35m-17-17h35" stroke="#D28B32" stroke-width="4"/>
 </g>
-<!-- tiny colourful dots -->
-<g>
- <circle cx="290" cy="340" r="8" fill="#F4A261"/><circle cx="320" cy="360" r="5" fill="#8ECAE6"/>
- <circle cx="720" cy="90" r="7" fill="#E76F51"/><circle cx="750" cy="110" r="5" fill="#6D597A"/>
- <circle cx="1000" cy="55" r="6" fill="#2A9D8F"/><circle cx="1215" cy="140" r="7" fill="#E76F51"/>
+<g fill="#E58B78"><circle cx="300" cy="88" r="6"/><circle cx="326" cy="108" r="4"/></g>
+<g fill="#8C75A8"><circle cx="840" cy="330" r="5"/><circle cx="865" cy="350" r="3"/></g>
+<!-- typography -->
+<text x="112" y="105" fill="#76618E" font-family="Trebuchet MS, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">HELLO THERE, INTERNET!</text>
+<text x="104" y="208" fill="#302A3A" font-family="Trebuchet MS, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="-5">I'm Asia.</text>
+<path d="M112 226C225 246 352 245 454 225" fill="none" stroke="#E98E79" stroke-width="8" stroke-linecap="round"/>
+<text x="112" y="286" fill="#51485C" font-family="Trebuchet MS, Arial, sans-serif" font-size="25">designer • beginner builder • curious about everything</text>
+<rect x="112" y="324" width="236" height="44" rx="22" fill="#6D597A"/>
+<text x="230" y="352" fill="#FFF9EE" font-family="Trebuchet MS, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1">CURRENTLY FIGURING IT OUT ✦</text>
+<!-- right-side hand-drawn mini icons -->
+<g transform="translate(1100 125)" fill="none" stroke="#51485C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="0" r="28" fill="#FFF9EE" stroke="#51485C"/>
+  <path d="M-13 -3h26M-10 -12l-7 9 7 9M10 -12l7 9-7 9M-6 -17l-4 34"/>
+  <path d="M75 52l9-17 9 17 18 3-13 12 3 18-17-9-16 9 3-18-13-12Z" fill="#FFF9EE" stroke="#51485C"/>
 </g>
-<!-- text -->
-<text x="100" y="105" fill="#6D597A" font-family="Verdana, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4">A LITTLE CORNER OF THE INTERNET</text>
-<text x="94" y="198" fill="#292536" font-family="Verdana, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-4">hi, I'm Asia!</text>
-<text x="102" y="250" fill="#4B4453" font-family="Verdana, Arial, sans-serif" font-size="25">designing things • learning things • asking too many questions</text>
-<rect x="100" y="292" width="350" height="46" rx="23" fill="#292536"/>
-<text x="275" y="321" fill="#FFF7E8" font-family="Verdana, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1">CURIOSITY IN PROGRESS ✳</text>
-<text x="1190" y="390" fill="#4B4453" font-family="Verdana, Arial, sans-serif" font-size="13" text-anchor="end">DESIGN  /  CODE  /  RABBIT HOLES</text>
+<text x="1190" y="390" fill="#51485C" font-family="Trebuchet MS, Arial, sans-serif" font-size="14" text-anchor="end">DESIGN / CODE / CURIOSITY</text>
 </svg>
