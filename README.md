@@ -1,83 +1,85 @@
-<!-- PROFILE README | EDITORIAL RED / CHARCOAL -->
+<!-- PROFILE README | PERSONAL, COLOURFUL, A LITTLE CHAOTIC -->
 <div align="center">
-  <img src="./header.svg" width="100%" alt="Asia Batool Memon — Design, code and experiment">
+  <img src="./header.svg" width="100%" alt="Asia Batool Memon — Design, code and curiosity">
 
-  <h1>Asia Batool Memon</h1>
-  <p><strong>Creative Designer · Curious Builder · Lifelong Learner</strong></p>
-  <p>Interested in how things look, how they work, and why people think the way they do.</p>
-
+  <h1>hey, I'm Asia 👋</h1>
+  <p><strong>Designer by background. Curious builder by habit. Professional rabbit-hole explorer.</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/design-FF7A6B?style=flat-square&logoColor=white" alt="Design">
+    <img src="https://img.shields.io/badge/code-8B7CFF?style=flat-square&logoColor=white" alt="Code">
+    <img src="https://img.shields.io/badge/curiosity-F2C14E?style=flat-square&logoColor=222222" alt="Curiosity">
+  </p>
   <a href="https://www.linkedin.com/in/asia-batool-memon">LinkedIn</a>
-  &nbsp; · &nbsp;
+  &nbsp; ✦ &nbsp;
   <a href="https://github.com/asiabatoolmemon">GitHub</a>
 </div>
 
 ---
 
-## 01 — A little about me
+## a little about me
 
-I'm a creative designer with a growing interest in technology, science, and how people think.
+I'm a creative designer who got curious about what happens *behind* the things we see on a screen.
 
-I enjoy the visual side of building things, but I'm also curious about what happens behind the scenes: how machines work, how technology is built, and how the human mind makes sense of the world. I'm learning through small projects, experimentation, and lots of questions.
+I like making things, pulling them apart (metaphorically, for now), learning how they work, and following questions that lead to even more questions.
 
-- 🎨 Background in graphic and visual design
-- 💻 Learning to build for the web
-- 🧩 Prefer experimenting and figuring things out hands-on
-- 🌱 Exploring open source and creative technology
+Somewhere between designing a page, debugging code, and reading about the human brain, I decided that having just one interest sounds a little boring.
 
-## 02 — Things I'm curious about
+- 🎨 My starting point is graphic and visual design.
+- 💻 I'm learning web development and programming by building small projects.
+- 🧪 I learn best by trying things, getting confused, and trying again.
+- 🌱 I'm exploring open source and looking for ways to contribute as a beginner.
 
-- 🤖 **Robotics** — how software, electronics, and mechanics come together
-- ⚡ **Electronics** — understanding circuits and the technology around us
-- 🧠 **Psychology** — human behaviour, thinking, and the brain
-- ✈️ **Aviation** — aircraft, flight, and the systems behind aviation
+## current rabbit holes
 
-These are areas I'm interested in exploring and learning about, not skills I'm claiming to have mastered.
+A few subjects I keep coming back to:
 
-## 03 — My toolkit
+| | |
+|:--|:--|
+| 🤖 **Robotics** | How software, electronics and mechanics work together. |
+| 🧠 **Psychology** | Human behaviour, thinking and the brain. |
+| ⚡ **Electronics** | Circuits, components and the technology around us. |
+| ✈️ **Aviation** | Aircraft, flight and the systems that make aviation work. |
+
+*Currently interests to explore, not expertise claims. One step at a time.*
+
+## things I've been learning
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-181316?style=for-the-badge&logo=html5&logoColor=E76F61" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-181316?style=for-the-badge&logo=css3&logoColor=E76F61" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-learning-181316?style=for-the-badge&logo=javascript&logoColor=E7C65A" alt="JavaScript learning">
-  <img src="https://img.shields.io/badge/C%2B%2B-learning-181316?style=for-the-badge&logo=cplusplus&logoColor=E7C65A" alt="C++ learning">
-  <img src="https://img.shields.io/badge/GitHub-181316?style=for-the-badge&logo=github&logoColor=F4EDEF" alt="GitHub">
-  <img src="https://img.shields.io/badge/VS_Code-181316?style=for-the-badge&logo=visualstudiocode&logoColor=E76F61" alt="Visual Studio Code">
+  <img src="https://img.shields.io/badge/HTML5-E76F51?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-5271B9?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F0D45A?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript">
+  <img src="https://img.shields.io/badge/C%2B%2B-659AD2?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/GitHub-29252B?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS_Code-2676C9?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
 </p>
 
-**Comfortable with:** HTML, CSS, responsive layouts, basic GitHub workflows and VS Code.
+**I've worked with:** HTML, CSS, responsive layouts and basic GitHub workflows.
 
-**Currently learning:** JavaScript and C++ fundamentals.
+**I'm practising:** JavaScript and C++ fundamentals.
 
-## 04 — Selected project
+## one thing I've built
 
 <div align="center">
   <a href="https://github.com/asiabatoolmemon/AcousticX">
-    <img src="./artboard-acousticx.svg" width="240" alt="AcousticX project preview">
+    <img src="./artboard-acousticx.svg" width="260" alt="AcousticX headphone landing page preview">
   </a>
-  <p><strong>ACOUSTICX — Headphone landing page</strong></p>
-  <p>A responsive website built with HTML and CSS. I used it to practise page structure, layout, styling and responsive design.</p>
-  <a href="https://asiabatoolmemon.github.io/AcousticX/">LIVE DEMO ↗</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/asiabatoolmemon/AcousticX">SOURCE CODE ↗</a>
+  <h3>🎧 AcousticX</h3>
+  <p>A headphone landing page where I practised HTML, CSS, layout and responsive design.</p>
+  <a href="https://asiabatoolmemon.github.io/AcousticX/">live demo ↗</a>
+  &nbsp; ✦ &nbsp;
+  <a href="https://github.com/asiabatoolmemon/AcousticX">source code ↗</a>
 </div>
 
-## 05 — What I'm exploring
+## currently…
 
-- Building interactive web projects with JavaScript
-- Getting stronger at programming fundamentals with C++
-- Improving responsive design and front-end skills
-- Learning how open-source projects work
-- Exploring the intersection of design and technology
+- Making little projects instead of waiting until I know everything.
+- Getting more comfortable with JavaScript and programming fundamentals.
+- Exploring open-source communities and beginner-friendly contributions.
+- Collecting new questions faster than I can answer them.
 
-## 06 — Find me
+---
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/asia-batool-memon">
-    <img src="https://img.shields.io/badge/LinkedIn-181316?style=for-the-badge&logo=linkedin&logoColor=E76F61" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/asiabatoolmemon">
-    <img src="https://img.shields.io/badge/GitHub-181316?style=for-the-badge&logo=github&logoColor=F4EDEF" alt="GitHub">
-  </a>
-  <br><br>
-  <sub>DESIGN THOUGHTFULLY. BUILD INTENTIONALLY.</sub>
+  <p><strong>Here to learn, make things, break the confusion, repeat.</strong></p>
+  <sub>Thanks for stopping by. Have a look around ✨</sub>
 </div>
