@@ -47,8 +47,6 @@ I learn by making things: experimenting with layouts, building small web project
 <p align="center">
   <a href="https://github.com/asiabatoolmemon/AcousticX"><img src="./artboard-acousticx.svg?v=3" width="195" alt="AcousticX project card"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/asiabatoolmemon/OIBSIP"><img src="./artboard-oasis.svg?v=3" width="195" alt="Oasis Sips & Work design card"></a>
-  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/asia-batool-memon"><img src="./artboard-linkedin.svg?v=3" width="195" alt="LinkedIn profile card"></a>
 </p>
 
@@ -60,11 +58,6 @@ I learn by making things: experimenting with layouts, building small web project
 A responsive headphone landing page built with HTML and CSS. A hands-on project for practising page structure, layout, and responsive design.
 
 [View the live website](https://asiabatoolmemon.github.io/AcousticX/) · [Explore the code](https://github.com/asiabatoolmemon/AcousticX)
-
-### OIBSIP
-A repository for graphic design internship tasks and deliverables.
-
-[Explore the repository](https://github.com/asiabatoolmemon/OIBSIP)
 
 ---
 
