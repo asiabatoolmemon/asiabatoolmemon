@@ -1,6 +1,5 @@
 <!-- PROFILE README | PLAYFUL, CURIOUS, COLOURFUL -->
 <div align="center">
-  <img src="./header.svg" width="100%" alt="Asia Batool Memon — design, code and curiosity">
 
   <h1>hey, I'm Asia 👋</h1>
   <p><strong>Designer by background. Curious builder by habit. Professional rabbit-hole explorer.</strong></p>
